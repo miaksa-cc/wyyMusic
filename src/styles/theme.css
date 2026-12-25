@@ -1,0 +1,127 @@
+/* 三套主题：红色（默认）、浅色、深色 */
+:root,
+[data-theme='red'] {
+  --brand: #c20c0c;
+  --brand-hover: #a80a0a;
+  --header-bg: #c20c0c;
+  --header-text: #fff;
+  --header-sub: rgba(255, 255, 255, 0.75);
+  --header-search-bg: rgba(255, 255, 255, 0.22);
+  --header-search-text: #fff;
+  --header-search-placeholder: rgba(255, 255, 255, 0.75);
+  --sidebar-bg: #f5f5f7;
+  --sidebar-border: #e6e6e9;
+  --sidebar-text: #333;
+  --sidebar-hover: #eaeaea;
+  --sidebar-active-bg: #e8e8eb;
+  --sidebar-active-text: #c20c0c;
+  --main-bg: #fff;
+  --card-bg: #fff;
+  --text-primary: #333;
+  --text-secondary: #666;
+  --text-muted: #999;
+  --border: #ebebed;
+  --row-hover: #f5f7fa;
+  --row-active: #f0f2f5;
+  --player-bg: #f6f6f8;
+  --player-border: #e2e2e5;
+  --shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+}
+
+[data-theme='light'] {
+  --brand: #c20c0c;
+  --brand-hover: #a80a0a;
+  --header-bg: #fff;
+  --header-text: #333;
+  --header-sub: #888;
+  --header-search-bg: #f2f2f5;
+  --header-search-text: #333;
+  --header-search-placeholder: #999;
+  --sidebar-bg: #fafafa;
+  --sidebar-border: #ededf0;
+  --sidebar-text: #444;
+  --sidebar-hover: #f0f0f2;
+  --sidebar-active-bg: #f2f2f5;
+  --sidebar-active-text: #c20c0c;
+  --main-bg: #fff;
+  --card-bg: #fff;
+  --text-primary: #333;
+  --text-secondary: #666;
+  --text-muted: #999;
+  --border: #ededf0;
+  --row-hover: #f7f8fa;
+  --row-active: #f0f2f5;
+  --player-bg: #fff;
+  --player-border: #e8e8eb;
+  --shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+[data-theme='dark'] {
+  --brand: #ec4141;
+  --brand-hover: #d73535;
+  --header-bg: #202127;
+  --header-text: #e8e8e8;
+  --header-sub: #a0a0a8;
+  --header-search-bg: #2d2e35;
+  --header-search-text: #e8e8e8;
+  --header-search-placeholder: #8b8b94;
+  --sidebar-bg: #191a1f;
+  --sidebar-border: #2a2b32;
+  --sidebar-text: #c9c9d0;
+  --sidebar-hover: #26272e;
+  --sidebar-active-bg: #2c2d35;
+  --sidebar-active-text: #ec4141;
+  --main-bg: #22232a;
+  --card-bg: #26272e;
+  --text-primary: #e4e4e8;
+  --text-secondary: #a8a8b2;
+  --text-muted: #777781;
+  --border: #33343c;
+  --row-hover: #2b2c34;
+  --row-active: #33343d;
+  --player-bg: #1b1c21;
+  --player-border: #2e2f36;
+  --shadow: 0 4px 24px rgba(0, 0, 0, 0.45);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', sans-serif;
+  color: var(--text-primary);
+  background: var(--main-bg);
+  font-size: 14px;
+  overflow: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(140, 140, 150, 0.35);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
